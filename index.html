@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Executivo - Garagem Moderna</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .critical-animate { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .7; } }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Top Navigation / Header -->
+    <header class="bg-slate-900 text-white p-6 shadow-xl">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="bg-orange-500 p-3 rounded-lg">
+                    <i class="fas fa-car-side fa-2x"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold uppercase tracking-wider">Garagem Moderna</h1>
+                    <p class="text-slate-400 text-sm">Dashboard Executivo | Serra - ES</p>
+                </div>
+            </div>
+            <div class="mt-4 md:mt-0 text-right">
+                <div class="text-sm bg-slate-800 px-4 py-2 rounded-full border border-slate-700">
+                    <span class="text-slate-400">Data:</span> 12/02/2026 | 
+                    <span class="text-slate-400">CEO:</span> Guga Gadelha
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-6 space-y-8">
+
+        <!-- Status & Overview Cards -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-gray-400 font-semibold uppercase text-xs tracking-widest">Status Geral</span>
+                    <span class="flex h-3 w-3 bg-red-500 rounded-full critical-animate"></span>
+                </div>
+                <h2 class="text-2xl font-bold text-red-600 uppercase italic">Crítico</h2>
+                <p class="text-gray-500 text-sm mt-1">Ação de desova urgente necessária</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+                <div class="text-gray-400 font-semibold uppercase text-xs tracking-widest mb-4 italic text-right italic">
+                    <a href="https://www.instagram.com/garagemodernaveiculos/" target="_blank" class="text-blue-500 hover:underline">@garagemodernaveiculos</a>
+                </div>
+                <h2 class="text-2xl font-bold">50 - 55</h2>
+                <p class="text-gray-500 text-sm mt-1">Carros no Pátio (Médio)</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+                <span class="text-gray-400 font-semibold uppercase text-xs tracking-widest block mb-4 italic">Liquidez Presa</span>
+                <h2 class="text-2xl font-bold text-slate-800">> R$ 2.000.000</h2>
+                <p class="text-gray-500 text-sm mt-1">Carros com +100 dias</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+                <span class="text-gray-400 font-semibold uppercase text-xs tracking-widest block mb-4 italic">Vendas Fev/26</span>
+                <div class="flex items-end space-x-2">
+                    <h2 class="text-4xl font-black text-slate-800">01</h2>
+                    <span class="text-red-500 text-sm font-bold pb-1"><i class="fas fa-arrow-down"></i> -92%</span>
+                </div>
+                <p class="text-gray-500 text-sm mt-1 italic">Vs média de 15/mês</p>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Timeline (Left) -->
+            <div class="lg:col-span-1 space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-bold mb-6 flex items-center">
+                        <i class="fas fa-route mr-3 text-orange-500"></i> Linha do Tempo
+                    </h3>
+                    <div class="space-y-6 relative border-l-2 border-orange-100 ml-3 pl-6">
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 h-4 w-4 bg-orange-500 rounded-full ring-4 ring-orange-50 text-white"></span>
+                            <h4 class="font-bold text-sm">Out/25 - Onboarding</h4>
+                            <p class="text-xs text-gray-500">Diagnóstico de equipe despreparada.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 h-4 w-4 bg-orange-500 rounded-full ring-4 ring-orange-50"></span>
+                            <h4 class="font-bold text-sm">Nov/25 - Comercial</h4>
+                            <p class="text-xs text-gray-500">Treinamento MAPA e Blocos de Ligação.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 h-4 w-4 bg-orange-500 rounded-full ring-4 ring-orange-50"></span>
+                            <h4 class="font-bold text-sm">Jan/26 - PPL</h4>
+                            <p class="text-xs text-gray-500">Adm nota 10. Marketing nota 3.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 h-4 w-4 bg-orange-500 rounded-full ring-4 ring-orange-50"></span>
+                            <h4 class="font-bold text-sm">Jan/26 - Edição de Vídeo</h4>
+                            <p class="text-xs text-gray-500">Treinamento CapCut com Matheus.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1 h-4 w-4 bg-red-500 rounded-full ring-4 ring-red-50"></span>
+                            <h4 class="font-bold text-sm">Fev/26 - Choque de Giro</h4>
+                            <p class="text-xs text-gray-500 font-semibold text-red-600 underline">Relatório de idade de estoque.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analysis & Actions (Right) -->
+            <div class="lg:col-span-2 space-y-6">
+                
+                <!-- Root Cause -->
+                <div class="bg-slate-50 p-6 rounded-2xl border-2 border-dashed border-slate-200">
+                    <h3 class="text-lg font-bold mb-4 flex items-center text-slate-700">
+                        <i class="fas fa-magnifying-glass mr-3"></i> Análise Causa Raiz
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-medium text-sm">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <span class="text-red-500 block mb-2 font-bold">Variabilidade</span>
+                            Marlene sobrecarregada = Inconsistência no repasse à equipe.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+                            <span class="text-red-500 block mb-2 font-bold">Muda (Desperdício)</span>
+                            Muitos leads, mas venda "morna" e falta de propostas.
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 text-red-700">
+                            <span class="text-red-500 block mb-2 font-bold italic">Vício de Inércia</span>
+                            Equipe trava na falta de processos de acompanhamento.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CEO Bata nesses pontos -->
+                <div class="bg-orange-600 text-white p-8 rounded-2xl shadow-lg relative overflow-hidden">
+                    <i class="fas fa-bullseye absolute -right-8 -bottom-8 fa-10x opacity-10"></i>
+                    <h3 class="text-xl font-bold mb-6 flex items-center uppercase italic underline decoration-orange-300 underline-offset-8">
+                         Destaques para o CEO
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <p class="font-bold text-orange-200 uppercase text-xs mb-2">Ponto de Travamento:</p>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>Marlene não repassa dashboards para equipe e sócios.</li>
+                                <li>José Paulo resiste a incentivos para estoque antigo (Acredita no "carro bom").</li>
+                            </ul>
+                        </div>
+                        <div class="bg-orange-700/50 p-4 rounded-xl border border-orange-400">
+                            <p class="font-bold text-orange-200 uppercase text-xs mb-2 italic">Sugestão de Discurso:</p>
+                            <p class="text-sm italic leading-relaxed">
+                                "José Paulo, Corolla com 335 dias não é patrimônio, é <strong>prejuízo diário</strong>. Precisamos de 'Ritmo de Dono' na equipe: Marlene delega o lavador e cobra o vendedor. Sem dashboard, vocês estão voando às cegas."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sales Data Chart (Visual Representation) -->
+        <section class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="text-lg font-bold mb-6"><i class="fas fa-chart-line mr-3 text-slate-400"></i> Tendência de Vendas</h3>
+            <div class="flex items-end justify-between h-48 space-x-4 px-4">
+                <div class="flex-1 flex flex-col items-center">
+                    <div class="w-full bg-slate-300 rounded-t-lg" style="height: 100%"></div>
+                    <span class="mt-4 font-bold text-sm">DEZ (18)</span>
+                </div>
+                <div class="flex-1 flex flex-col items-center">
+                    <div class="w-full bg-slate-400 rounded-t-lg" style="height: 72%"></div>
+                    <span class="mt-4 font-bold text-sm text-gray-500">JAN (13)</span>
+                </div>
+                <div class="flex-1 flex flex-col items-center">
+                    <div class="w-full bg-red-500 rounded-t-lg shadow-[0_0_15px_rgba(239,68,68,0.5)]" style="height: 5%"></div>
+                    <span class="mt-4 font-bold text-sm text-red-600">FEV (01)*</span>
+                </div>
+            </div>
+            <p class="text-center text-xs text-gray-400 mt-6">* Dados coletados até o dia 11/02.</p>
+        </section>
+
+        <!-- Critical Bottleneck Items -->
+        <section class="bg-red-50 border border-red-200 p-6 rounded-2xl">
+            <h3 class="text-red-700 font-bold mb-4 uppercase flex items-center tracking-wider">
+                <i class="fas fa-clock mr-3 animate-bounce"></i> Gargalos Críticos (Imobilizado)
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center p-4 bg-white rounded-xl border border-red-100">
+                    <div class="bg-red-100 text-red-600 p-3 rounded-lg mr-4"><i class="fas fa-hourglass-end"></i></div>
+                    <div>
+                        <p class="text-xs text-gray-400 uppercase font-bold tracking-tighter">Captiva</p>
+                        <p class="text-lg font-black text-red-600">711 Dias</p>
+                    </div>
+                </div>
+                <div class="flex items-center p-4 bg-white rounded-xl border border-red-100">
+                    <div class="bg-red-100 text-red-600 p-3 rounded-lg mr-4"><i class="fas fa-hourglass-half"></i></div>
+                    <div>
+                        <p class="text-xs text-gray-400 uppercase font-bold tracking-tighter">Corolla GRS</p>
+                        <p class="text-lg font-black text-red-500">335 Dias</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-6 text-center text-gray-400 text-xs">
+        <p>Dashboard Gerado em 12/02/2026 | Sistema G30 Inteligência Automotiva</p>
+    </footer>
+
+</body>
+</html>
